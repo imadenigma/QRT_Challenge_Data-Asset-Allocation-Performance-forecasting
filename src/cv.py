@@ -30,4 +30,3 @@ def evaluate(model, df, features, folds, target="target"):
     print(f"acc {scores.mean():.4f} ± {scores.std():.4f} | vs always-1 {scores.mean() - y.mean():+.4f}")
     print("per group:", hit.groupby(df["GROUP"]).mean().round(4).to_dict())
     return scores, oof
-
