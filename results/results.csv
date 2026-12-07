@@ -1,0 +1,19 @@
+time,name,n_features,mean,std,vs_always_1,notes
+2026-12-03 20:18,lgbm_benchmark,53,0.5217,0.002,0.0145,lr = 0.01 and depth = 3 and n = 500
+2026-12-03 20:19,noise_floor_benchmark,53,0.5056,0.0006,-0.0016,5 shuffles
+2026-12-03 20:20,noise_floor_benchmark,53,0.5065,0.0003,-0.0007,5 shuffles
+2026-12-03 21:21,rule_sign_RET_1,1,0.5117,0.0025,0.0045,no fitting
+2026-12-03 21:22,rule_sign_RET_1,1,0.5189,0.0025,0.0117,no fitting
+2026-12-03 21:29,logreg_raw,41,0.521,0.0028,0.0138,median impute + indicator scaled log turnover
+2026-12-03 21:29,ridge_raw,41,0.5209,0.0033,0.0137,median impute + indicator scaled log turnover
+2026-12-03 21:38,lgbm_raw,41,0.5216,0.0019,0.0144,raw features only
+2026-12-05 18:40,lgbm_benchmark,53,0.5217,0.002,0.0145,lr = 0.01 and depth = 3 and n = 500
+2026-12-05 18:40,noise_floor_benchmark,53,0.5056,0.0006,-0.0016,5 shuffles
+2026-12-05 18:40,noise_floor_benchmark,53,0.5065,0.0003,-0.0007,5 shuffles
+2026-12-05 18:40,rule_sign_RET_1,1,0.5189,0.0025,0.0117,no fitting
+2026-12-05 18:41,logreg_raw,41,0.521,0.0028,0.0138,median impute + indicator scaled log turnover
+2026-12-05 18:41,ridge_raw,41,0.5209,0.0033,0.0137,median impute + indicator scaled log turnover
+2026-12-05 18:41,lgbm_raw,41,0.5216,0.0019,0.0144,raw features only
+2026-12-05 20:49,lgbm_raw+f1,49,0.5228,0.0016,0.0156, | vs baseline +0.0011 | t 3.3
+2026-12-05 20:53,lgbm_raw+f1,49,0.5233,0.0027,0.0161, | vs baseline +0.0018 | t 3.2
+2026-12-05 21:08,logreg_raw+f1,49,0.5215,0.0017,0.0143, | vs baseline +0.0003 | t 0.6
