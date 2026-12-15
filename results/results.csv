@@ -17,3 +17,227 @@ time,name,n_features,mean,std,vs_always_1,notes
 2026-12-05 20:49,lgbm_raw+f1,49,0.5228,0.0016,0.0156, | vs baseline +0.0011 | t 3.3
 2026-12-05 20:53,lgbm_raw+f1,49,0.5233,0.0027,0.0161, | vs baseline +0.0018 | t 3.2
 2026-12-05 21:08,logreg_raw+f1,49,0.5215,0.0017,0.0143, | vs baseline +0.0003 | t 0.6
+2026-12-07 17:28,lgbm_raw+f1_core,44,0.5223,0.0018,0.0151,"pruned f1, baseline = full f1 | vs baseline +0.0001 | t 0.5"
+2026-12-07 17:39,lgbm_core+f2,60,0.5223,0.0017,0.0151,family 2 cross-sectional | vs baseline -0.0001 | t -0.4
+2026-12-07 17:44,logreg_raw+f2,57,0.5221,0.0018,0.0149,"family 2, logistic | vs baseline +0.0007 | t 1.0"
+2026-12-07 17:47,lgbm_core+f3,47,0.5211,0.0017,0.0139,"family 3, market-level per (date, group) | vs baseline -0.0009 | t -1.8"
+2026-12-07 19:51,frame_B_classif,44,0.5229,0.0014,0.0157,target framing vs A (MSE raw) | vs baseline +0.0003 | t 0.4
+2026-12-07 19:51,frame_C_zscore,44,0.5233,0.0015,0.0161,target framing vs A (MSE raw) | vs baseline +0.0013 | t 2.4
+2026-12-07 19:51,frame_D_weighted,44,0.5226,0.0019,0.0154,target framing vs A (MSE raw) | vs baseline +0.0005 | t 1.1
+2026-12-07 19:53,frame_B_classif,44,0.5234,0.0023,0.0162,target framing vs A (MSE raw) | vs baseline +0.0014 | t 1.9
+2026-12-07 19:53,frame_B_classif,44,0.5234,0.0023,0.0162,target framing vs A (MSE raw) | vs baseline +0.0014 | t 1.9
+2026-12-07 19:54,frame_C_zscore,44,0.5228,0.0029,0.0156,target framing vs A (MSE raw) | vs baseline +0.0012 | t 1.9
+2026-12-07 19:54,frame_D_weighted,44,0.5227,0.0027,0.0155,target framing vs A (MSE raw) | vs baseline +0.0008 | t 1.3
+2026-12-07 20:07,tune_mcs_200,44,0.5229,0.0022,0.0157,"vs mcs=20, n=1000, TARGET_Z | vs baseline -0.0002 | t -1.1"
+2026-12-07 20:07,tune_mcs_1000,44,0.5229,0.0023,0.0157,"vs mcs=20, n=1000, TARGET_Z | vs baseline -0.0004 | t -1.7"
+2026-12-07 20:08,tune_mcs_5000,44,0.523,0.0023,0.0158,"vs mcs=20, n=1000, TARGET_Z | vs baseline +0.0004 | t 1.0"
+2026-12-07 20:10,tune_d2,44,0.5226,0.0026,0.0154,"vs depth 3, n=1000, TARGET_Z | vs baseline -0.0005 | t -1.0"
+2026-12-07 20:11,tune_d4,44,0.5233,0.0021,0.0161,"vs depth 3, n=1000, TARGET_Z | vs baseline +0.0001 | t 0.2"
+2026-12-07 20:12,tune_d5,44,0.523,0.0023,0.0158,"vs depth 3, n=1000, TARGET_Z | vs baseline -0.0002 | t -0.4"
+2026-12-07 20:13,tune_d5_mcs1000,44,0.5229,0.002,0.0157,"vs depth 3, n=1000, TARGET_Z | vs baseline -0.0005 | t -1.0"
+2026-12-07 20:16,tune_sampling_0.7,44,0.5234,0.0027,0.0162,"vs no sampling, n=1000, depth 3, TARGET_Z | vs baseline +0.0003 | t 0.8"
+2026-12-07 20:27,baseline_s0,44,0.523,0.0013,0.0158,campaign 
+2026-12-07 20:28,baseline_s100,44,0.5231,0.0022,0.0159,campaign 
+2026-12-07 20:29,samp07_s0,44,0.5232,0.0006,0.016,campaign  | vs baseline +0.0004 | t 1.3
+2026-12-07 20:29,samp07_rs43_s0,44,0.5234,0.0011,0.0162,campaign  | vs baseline +0.0006 | t 1.8
+2026-12-07 20:30,samp07_rs44_s0,44,0.5232,0.0012,0.016,campaign  | vs baseline +0.0003 | t 0.9
+2026-12-07 20:31,samp07_rs45_s0,44,0.5233,0.001,0.0161,campaign  | vs baseline +0.0005 | t 1.5
+2026-12-07 20:31,samp07_rs46_s0,44,0.5233,0.0012,0.0161,campaign  | vs baseline +0.0005 | t 1.4
+2026-12-07 20:31,avg5_samp07_s0,44,0.5232,0.0011,0.016,campaign blend of samp07+samp07_rs43+samp07_rs44+samp07_rs45+samp07_rs46 | vs baseline +0.0004 | t 1.2
+2026-12-07 20:32,clf_s0,44,0.5235,0.0014,0.0163,campaign  | vs baseline +0.0002 | t 0.3
+2026-12-07 20:33,clf_samp07_s0,44,0.524,0.0009,0.0168,campaign  | vs baseline +0.0007 | t 1.1
+2026-12-07 20:34,logreg_raw_f2_s0,57,0.5221,0.0018,0.0149,campaign  | vs baseline -0.0008 | t -0.8
+2026-12-07 20:34,blend_reg_clf_std_s0,44,0.5232,0.0012,0.016,campaign blend of baseline+clf | vs baseline +0.0001 | t 0.3
+2026-12-07 20:34,blend_reg_clf_rankdate_s0,44,0.5214,0.001,0.0142,campaign blend of baseline+clf | vs baseline -0.0017 | t -2.2
+2026-12-07 20:34,blend_reg_clf_rankglobal_s0,44,0.5233,0.0012,0.0161,campaign blend of baseline+clf | vs baseline +0.0002 | t 0.5
+2026-12-07 20:34,blend_reg_logreg_std_s0,61,0.5242,0.0016,0.017,campaign blend of baseline+logreg_raw_f2 | vs baseline +0.0015 | t 2.4
+2026-12-07 20:34,blend_reg_clf_logreg_std_s0,61,0.524,0.0014,0.0168,campaign blend of baseline+clf+logreg_raw_f2 | vs baseline +0.0011 | t 1.9
+2026-12-07 20:35,te_k500_s0,51,0.5246,0.0009,0.0174,campaign  | vs baseline +0.0014 | t 2.2
+2026-12-07 20:36,te_k500_alloc_only_s0,51,0.5247,0.0013,0.0175,campaign  | vs baseline +0.0014 | t 2.4
+2026-12-07 20:36,group_cat_s0,45,0.5225,0.0013,0.0153,campaign  | vs baseline -0.0005 | t -1.8
+2026-12-07 20:37,per_group_s0,45,0.5211,0.0012,0.0139,campaign  | vs baseline -0.0011 | t -1.0
+2026-12-07 20:38,vol_all_s0,54,0.5233,0.0014,0.0161,campaign  | vs baseline +0.0007 | t 2.2
+2026-12-07 20:39,vol_vwm_s0,47,0.5232,0.0012,0.016,campaign  | vs baseline +0.0006 | t 2.0
+2026-12-07 20:39,samp07_s100,44,0.5234,0.0027,0.0162,campaign  | vs baseline +0.0003 | t 0.8
+2026-12-07 20:40,samp07_rs43_s100,44,0.5234,0.0028,0.0162,campaign  | vs baseline +0.0003 | t 0.8
+2026-12-07 20:41,samp07_rs44_s100,44,0.5235,0.0029,0.0163,campaign  | vs baseline +0.0003 | t 0.8
+2026-12-07 20:42,samp07_rs45_s100,44,0.5234,0.0025,0.0162,campaign  | vs baseline +0.0002 | t 0.6
+2026-12-07 20:42,samp07_rs46_s100,44,0.5236,0.0028,0.0164,campaign  | vs baseline +0.0006 | t 1.7
+2026-12-07 20:42,avg5_samp07_s100,44,0.5236,0.0027,0.0164,campaign blend of samp07+samp07_rs43+samp07_rs44+samp07_rs45+samp07_rs46 | vs baseline +0.0004 | t 1.1
+2026-12-07 20:43,clf_s100,44,0.5232,0.0025,0.016,campaign  | vs baseline -0.0004 | t -0.5
+2026-12-07 20:44,clf_samp07_s100,44,0.524,0.0018,0.0168,campaign  | vs baseline +0.0008 | t 1.2
+2026-12-07 20:50,logreg_raw_s0,41,0.521,0.001,0.0138,campaign  | vs baseline -0.0014 | t -1.5
+2026-12-07 20:50,ridge_z_raw_f2_s0,57,0.5217,0.0019,0.0145,campaign  | vs baseline -0.0013 | t -1.4
+2026-12-07 20:50,blend_reg_logregraw_std_s0,45,0.5232,0.0013,0.016,campaign blend of baseline+logreg_raw | vs baseline +0.0008 | t 1.3
+2026-12-07 20:50,blend_reg_ridge_std_s0,61,0.5237,0.0017,0.0165,campaign blend of baseline+ridge_z_raw_f2 | vs baseline +0.0009 | t 1.6
+2026-12-07 20:50,blend_samp07_logreg_std_s0,61,0.5243,0.0015,0.0171,campaign blend of samp07+logreg_raw_f2 | vs baseline +0.0017 | t 2.6
+2026-12-07 20:50,blend_te_logreg_std_s0,61,0.5255,0.0013,0.0183,campaign blend of te_k500+logreg_raw_f2 | vs baseline +0.0030 | t 4.2
+2026-12-07 20:50,blend_vol_logreg_std_s0,71,0.5246,0.0019,0.0174,campaign blend of vol_all+logreg_raw_f2 | vs baseline +0.0021 | t 3.4
+2026-12-07 20:51,te_vol_s0,61,0.5248,0.0005,0.0176,campaign  | vs baseline +0.0015 | t 2.4
+2026-12-07 20:52,te_samp07_s0,51,0.5254,0.0009,0.0182,campaign  | vs baseline +0.0022 | t 3.7
+2026-12-07 20:52,blend_tevol_logreg_std_s0,71,0.5253,0.0014,0.0181,campaign blend of te_vol+logreg_raw_f2 | vs baseline +0.0030 | t 4.1
+2026-12-07 20:52,logreg_raw_f2_s100,57,0.5218,0.0014,0.0146,campaign  | vs baseline -0.0013 | t -1.4
+2026-12-07 20:52,blend_reg_clf_std_s100,44,0.5237,0.0027,0.0165,campaign blend of baseline+clf | vs baseline +0.0006 | t 1.3
+2026-12-07 20:52,blend_reg_clf_rankdate_s100,44,0.5218,0.0019,0.0146,campaign blend of baseline+clf | vs baseline -0.0016 | t -2.0
+2026-12-07 20:52,blend_reg_clf_rankglobal_s100,44,0.5238,0.0028,0.0166,campaign blend of baseline+clf | vs baseline +0.0007 | t 1.4
+2026-12-07 20:52,blend_reg_logreg_std_s100,61,0.5237,0.0017,0.0165,campaign blend of baseline+logreg_raw_f2 | vs baseline +0.0009 | t 1.5
+2026-12-07 20:52,blend_reg_clf_logreg_std_s100,61,0.5244,0.0019,0.0172,campaign blend of baseline+clf+logreg_raw_f2 | vs baseline +0.0015 | t 2.6
+2026-12-07 20:53,te_k500_s100,51,0.5251,0.002,0.0179,campaign  | vs baseline +0.0022 | t 3.5
+2026-12-07 20:54,te_k500_alloc_only_s100,48,0.5247,0.0019,0.0175,campaign  | vs baseline +0.0015 | t 2.8
+2026-12-07 20:55,group_cat_s100,45,0.5225,0.0026,0.0153,campaign  | vs baseline -0.0004 | t -1.4
+2026-12-07 20:56,per_group_s100,45,0.5206,0.002,0.0134,campaign  | vs baseline -0.0016 | t -1.4
+2026-12-07 20:56,vol_all_s100,54,0.5228,0.0024,0.0156,campaign  | vs baseline -0.0005 | t -1.3
+2026-12-07 20:57,vol_vwm_s100,47,0.5229,0.0027,0.0157,campaign  | vs baseline -0.0002 | t -0.5
+2026-12-07 20:57,logreg_raw_s100,41,0.5207,0.0011,0.0135,campaign  | vs baseline -0.0019 | t -2.0
+2026-12-07 20:58,ridge_z_raw_f2_s100,57,0.5218,0.002,0.0146,campaign  | vs baseline -0.0014 | t -1.5
+2026-12-07 20:58,blend_reg_logregraw_std_s100,45,0.5235,0.0019,0.0163,campaign blend of baseline+logreg_raw | vs baseline +0.0010 | t 1.6
+2026-12-07 20:58,blend_reg_ridge_std_s100,61,0.5237,0.0023,0.0165,campaign blend of baseline+ridge_z_raw_f2 | vs baseline +0.0007 | t 1.2
+2026-12-07 20:58,blend_samp07_logreg_std_s100,61,0.5237,0.0019,0.0165,campaign blend of samp07+logreg_raw_f2 | vs baseline +0.0009 | t 1.4
+2026-12-07 20:58,blend_te_logreg_std_s100,61,0.5252,0.0014,0.018,campaign blend of te_k500+logreg_raw_f2 | vs baseline +0.0027 | t 3.9
+2026-12-07 20:58,blend_vol_logreg_std_s100,71,0.5235,0.0018,0.0163,campaign blend of vol_all+logreg_raw_f2 | vs baseline +0.0008 | t 1.2
+2026-12-07 20:59,te_vol_s100,61,0.5248,0.0024,0.0176,campaign  | vs baseline +0.0019 | t 2.9
+2026-12-07 20:59,te_samp07_s100,51,0.525,0.0023,0.0178,campaign  | vs baseline +0.0021 | t 3.3
+2026-12-07 20:59,blend_tevol_logreg_std_s100,71,0.525,0.0016,0.0178,campaign blend of te_vol+logreg_raw_f2 | vs baseline +0.0025 | t 3.5
+2026-12-07 21:02,baseline_s-1,44,0.5238,0.0052,0.0166,campaign 
+2026-12-07 21:03,te_k500_s-1,51,0.5256,0.0056,0.0184,campaign  | vs baseline +0.0017 | t 2.6
+2026-12-07 21:03,logreg_raw_f2_s-1,57,0.5224,0.005,0.0152,campaign  | vs baseline -0.0012 | t -1.2
+2026-12-07 21:03,blend_reg_logreg_std_s-1,61,0.5243,0.0059,0.0171,campaign blend of baseline+logreg_raw_f2 | vs baseline +0.0008 | t 1.3
+2026-12-07 21:03,blend_te_logreg_std_s-1,61,0.5255,0.0059,0.0183,campaign blend of te_k500+logreg_raw_f2 | vs baseline +0.0020 | t 2.7
+2026-12-07 21:05,mlp_s0,45,0.5222,0.001,0.015,campaign  | vs baseline -0.0006 | t -0.8
+2026-12-07 21:05,blend_reg_mlp_std_s0,45,0.5229,0.0013,0.0157,campaign blend of baseline+mlp | vs baseline +0.0005 | t 0.8
+2026-12-07 21:05,blend_reg_logreg_mlp_std_s0,61,0.5236,0.0014,0.0164,campaign blend of baseline+logreg_raw_f2+mlp | vs baseline +0.0011 | t 1.8
+2026-12-07 21:05,blend_te_mlp_std_s0,45,0.5243,0.001,0.0171,campaign blend of te_k500+mlp | vs baseline +0.0016 | t 2.5
+2026-12-07 21:05,blend_te_logreg_mlp_std_s0,61,0.5247,0.0013,0.0175,campaign blend of te_k500+logreg_raw_f2+mlp | vs baseline +0.0026 | t 3.9
+2026-12-07 21:06,mlp_s100,45,0.5217,0.0016,0.0145,campaign  | vs baseline -0.0016 | t -1.8
+2026-12-07 21:06,blend_reg_mlp_std_s100,45,0.5232,0.0022,0.016,campaign blend of baseline+mlp | vs baseline +0.0002 | t 0.4
+2026-12-07 21:06,blend_reg_logreg_mlp_std_s100,61,0.5237,0.0017,0.0165,campaign blend of baseline+logreg_raw_f2+mlp | vs baseline +0.0007 | t 1.2
+2026-12-07 21:06,blend_te_mlp_std_s100,45,0.5246,0.0015,0.0174,campaign blend of te_k500+mlp | vs baseline +0.0016 | t 2.4
+2026-12-07 21:06,blend_te_logreg_mlp_std_s100,61,0.525,0.0013,0.0178,campaign blend of te_k500+logreg_raw_f2+mlp | vs baseline +0.0024 | t 3.6
+2026-12-07 21:06,baseline_s200,44,0.5236,0.0037,0.0164,campaign 
+2026-12-07 21:07,te_k500_s200,51,0.5246,0.0031,0.0174,campaign  | vs baseline +0.0009 | t 1.5
+2026-12-07 21:08,logreg_raw_f2_s200,57,0.5211,0.005,0.0139,campaign  | vs baseline -0.0025 | t -2.6
+2026-12-07 21:08,blend_reg_logreg_std_s200,61,0.5237,0.0044,0.0165,campaign blend of baseline+logreg_raw_f2 | vs baseline +0.0003 | t 0.4
+2026-12-07 21:08,blend_te_logreg_std_s200,61,0.5249,0.0044,0.0177,campaign blend of te_k500+logreg_raw_f2 | vs baseline +0.0019 | t 2.5
+2026-12-07 22:20,v2/te_s0,51,0.5258,0.0038,0.0186,dev only (holdout sealed)
+2026-12-07 22:20,v2/lr_s0,57,0.5224,0.0035,0.0152,dev only (holdout sealed)
+2026-12-07 22:20,v2/te+lr_s0,68,0.5256,0.0046,0.0184,dev only (holdout sealed)
+2026-12-07 22:21,v2/te_q50_s0,51,0.5244,0.0037,0.0172,dev only (holdout sealed) | vs te+lr -0.0019 t -2.1
+2026-12-07 22:21,v2/te_q50+lr_s0,68,0.5251,0.004,0.0179,dev only (holdout sealed) | vs te+lr -0.0008 t -1.6
+2026-12-07 22:22,v2/te_huber_s0,51,0.5253,0.0041,0.0181,dev only (holdout sealed) | vs te+lr -0.0007 t -0.8
+2026-12-07 22:22,v2/te_huber+lr_s0,68,0.5259,0.0045,0.0187,dev only (holdout sealed) | vs te+lr +0.0003 t 0.9
+2026-12-07 22:22,v2/te_s100,51,0.5249,0.0022,0.0177,dev only (holdout sealed)
+2026-12-07 22:23,v2/lr_s100,57,0.5218,0.004,0.0146,dev only (holdout sealed)
+2026-12-07 22:23,v2/te+lr_s100,68,0.5253,0.004,0.0181,dev only (holdout sealed)
+2026-12-07 22:24,v2/te_q50_s100,51,0.5255,0.0023,0.0183,dev only (holdout sealed) | vs te+lr -0.0009 t -1.0
+2026-12-07 22:24,v2/te_q50+lr_s100,68,0.525,0.0037,0.0178,dev only (holdout sealed) | vs te+lr -0.0009 t -2.0
+2026-12-07 22:25,v2/te_huber_s100,51,0.526,0.0024,0.0188,dev only (holdout sealed) | vs te+lr -0.0002 t -0.2
+2026-12-07 22:25,v2/te_huber+lr_s100,68,0.5255,0.0037,0.0183,dev only (holdout sealed) | vs te+lr -0.0000 t -0.1
+2026-12-07 22:26,v2/te_fac_s0,58,0.5251,0.0038,0.0179,dev only (holdout sealed) | vs te+lr -0.0006 t -0.8
+2026-12-07 22:26,v2/te_fac+lr_s0,75,0.5257,0.0045,0.0185,dev only (holdout sealed) | vs te+lr +0.0003 t 0.7
+2026-12-07 22:26,v2/lr_fac_s0,64,0.522,0.0033,0.0148,dev only (holdout sealed) | vs te+lr -0.0042 t -6.1
+2026-12-07 22:26,v2/te_fac+lr_fac_s0,75,0.5256,0.0047,0.0184,dev only (holdout sealed) | vs te+lr +0.0002 t 0.5
+2026-12-07 22:27,v2/te_lag_s0,57,0.5256,0.0037,0.0184,dev only (holdout sealed) | vs te+lr -0.0002 t -0.2
+2026-12-07 22:27,v2/te_lag+lr_s0,74,0.5253,0.0046,0.0181,dev only (holdout sealed) | vs te+lr -0.0002 t -0.7
+2026-12-07 22:28,v2/te_rich_s0,59,0.5253,0.0038,0.0181,dev only (holdout sealed) | vs te+lr -0.0004 t -0.6
+2026-12-07 22:28,v2/te_rich+lr_s0,76,0.5255,0.0046,0.0183,dev only (holdout sealed) | vs te+lr -0.0001 t -0.7
+2026-12-07 22:29,v2/te_fac_s100,58,0.5247,0.0033,0.0175,dev only (holdout sealed) | vs te+lr -0.0007 t -0.8
+2026-12-07 22:29,v2/te_fac+lr_s100,75,0.5252,0.0041,0.018,dev only (holdout sealed) | vs te+lr -0.0001 t -0.3
+2026-12-07 22:29,v2/lr_fac_s100,64,0.5216,0.0039,0.0144,dev only (holdout sealed) | vs te+lr -0.0042 t -6.2
+2026-12-07 22:29,v2/te_fac+lr_fac_s100,75,0.5251,0.0042,0.0179,dev only (holdout sealed) | vs te+lr -0.0001 t -0.3
+2026-12-07 22:30,v2/te_lag_s100,57,0.5245,0.0021,0.0173,dev only (holdout sealed) | vs te+lr -0.0011 t -1.5
+2026-12-07 22:30,v2/te_lag+lr_s100,74,0.5253,0.004,0.0181,dev only (holdout sealed) | vs te+lr -0.0000 t -0.1
+2026-12-07 22:31,v2/te_rich_s100,59,0.5247,0.0028,0.0175,dev only (holdout sealed) | vs te+lr -0.0009 t -1.2
+2026-12-07 22:31,v2/te_rich+lr_s100,76,0.5255,0.0037,0.0183,dev only (holdout sealed) | vs te+lr +0.0001 t 0.5
+2026-12-07 22:33,v2/te_peer_s0,60,0.5243,0.0036,0.0171,dev only (holdout sealed) | vs te+lr -0.0026 t -2.6
+2026-12-07 22:33,v2/te_peer+lr_s0,77,0.5254,0.0041,0.0182,dev only (holdout sealed) | vs te+lr -0.0007 t -1.4
+2026-12-07 22:34,v2/te_peerslope_s0,57,0.5252,0.004,0.018,dev only (holdout sealed) | vs te+lr -0.0014 t -1.6
+2026-12-07 22:34,v2/te_peerslope+lr_s0,74,0.5257,0.0044,0.0185,dev only (holdout sealed) | vs te+lr -0.0001 t -0.3
+2026-12-07 22:35,v2/te_peer_s100,60,0.524,0.0022,0.0168,dev only (holdout sealed) | vs te+lr -0.0023 t -2.2
+2026-12-07 22:35,v2/te_peer+lr_s100,77,0.5248,0.0044,0.0176,dev only (holdout sealed) | vs te+lr -0.0012 t -2.2
+2026-12-07 22:35,v2/te_peerslope_s100,57,0.5242,0.0029,0.017,dev only (holdout sealed) | vs te+lr -0.0016 t -1.9
+2026-12-07 22:35,v2/te_peerslope+lr_s100,74,0.5249,0.0044,0.0177,dev only (holdout sealed) | vs te+lr -0.0008 t -1.9
+2026-12-07 22:37,v2/te_dmd_s0,52,0.5238,0.0038,0.0166,dev only (holdout sealed) | vs te+lr -0.0017 t -1.9
+2026-12-07 22:37,v2/te_dmd+lr_s0,69,0.5249,0.0047,0.0177,dev only (holdout sealed) | vs te+lr -0.0005 t -1.0
+2026-12-07 22:38,v2/te_dmg_s0,53,0.5228,0.0038,0.0156,dev only (holdout sealed) | vs te+lr -0.0026 t -2.8
+2026-12-07 22:38,v2/te_dmg+lr_s0,70,0.5243,0.0045,0.0171,dev only (holdout sealed) | vs te+lr -0.0013 t -2.4
+2026-12-07 22:38,v2/te_dmd_s100,52,0.5242,0.0014,0.017,dev only (holdout sealed) | vs te+lr -0.0011 t -1.3
+2026-12-07 22:38,v2/te_dmd+lr_s100,69,0.5247,0.0036,0.0175,dev only (holdout sealed) | vs te+lr -0.0007 t -1.7
+2026-12-07 22:39,v2/te_dmg_s100,53,0.5235,0.0015,0.0163,dev only (holdout sealed) | vs te+lr -0.0011 t -1.2
+2026-12-07 22:39,v2/te_dmg+lr_s100,70,0.5245,0.0034,0.0173,dev only (holdout sealed) | vs te+lr -0.0006 t -1.3
+2026-12-07 22:40,v2/te_acat_s0,52,0.524,0.0037,0.0168,dev only (holdout sealed) | vs te+lr -0.0028 t -2.9
+2026-12-07 22:40,v2/te_acat+lr_s0,69,0.5253,0.0047,0.0181,dev only (holdout sealed) | vs te+lr -0.0006 t -1.2
+2026-12-07 22:41,v2/hgb_te_s0,51,0.5248,0.0041,0.0176,dev only (holdout sealed) | vs te+lr -0.0015 t -1.9
+2026-12-07 22:41,v2/te+lr+hgb_te_s0,68,0.5254,0.0045,0.0182,dev only (holdout sealed) | vs te+lr -0.0003 t -0.8
+2026-12-07 22:44,v2/et_te_s0,51,0.524,0.003,0.0168,dev only (holdout sealed) | vs te+lr -0.0016 t -1.6
+2026-12-07 22:44,v2/te+lr+et_te_s0,68,0.5262,0.004,0.019,dev only (holdout sealed) | vs te+lr +0.0009 t 1.9
+2026-12-07 22:45,v2/te_acat_s100,52,0.5242,0.0015,0.017,dev only (holdout sealed) | vs te+lr -0.0018 t -1.9
+2026-12-07 22:45,v2/te_acat+lr_s100,69,0.5256,0.0037,0.0184,dev only (holdout sealed) | vs te+lr +0.0003 t 0.6
+2026-12-07 22:45,v2/hgb_te_s100,51,0.5249,0.0023,0.0177,dev only (holdout sealed) | vs te+lr -0.0008 t -1.0
+2026-12-07 22:45,v2/te+lr+hgb_te_s100,68,0.5256,0.0035,0.0184,dev only (holdout sealed) | vs te+lr +0.0002 t 0.6
+2026-12-07 22:49,v2/et_te_s100,51,0.5241,0.0024,0.0169,dev only (holdout sealed) | vs te+lr -0.0012 t -1.2
+2026-12-07 22:49,v2/te+lr+et_te_s100,68,0.5257,0.0034,0.0185,dev only (holdout sealed) | vs te+lr +0.0007 t 1.4
+2026-12-07 22:51,v2/te_wd_s0,53,0.5243,0.0032,0.0171,dev only (holdout sealed) | vs te+lr -0.0019 t -2.1
+2026-12-07 22:51,v2/te_wd+lr_s0,70,0.5252,0.0042,0.018,dev only (holdout sealed) | vs te+lr -0.0005 t -1.3
+2026-12-07 22:52,v2/te_wd_s100,53,0.5242,0.0025,0.017,dev only (holdout sealed) | vs te+lr -0.0019 t -2.1
+2026-12-07 22:52,v2/te_wd+lr_s100,70,0.5249,0.0033,0.0177,dev only (holdout sealed) | vs te+lr -0.0006 t -1.4
+2026-12-07 22:53,v2/te_lean_s0,48,0.5246,0.0036,0.0174,dev only (holdout sealed) | vs te+lr -0.0015 t -1.9
+2026-12-07 22:53,v2/te_lean+lr_s0,65,0.5253,0.0044,0.0181,dev only (holdout sealed) | vs te+lr -0.0003 t -0.9
+2026-12-07 22:54,v2/te_rel_s0,52,0.5256,0.0037,0.0184,dev only (holdout sealed) | vs te+lr -0.0002 t -0.2
+2026-12-07 22:54,v2/te_rel+lr_s0,69,0.5254,0.0047,0.0182,dev only (holdout sealed) | vs te+lr -0.0002 t -1.3
+2026-12-07 22:55,v2/te_lean_s100,48,0.5251,0.0026,0.0179,dev only (holdout sealed) | vs te+lr -0.0007 t -1.0
+2026-12-07 22:55,v2/te_lean+lr_s100,65,0.5255,0.0041,0.0183,dev only (holdout sealed) | vs te+lr +0.0001 t 0.2
+2026-12-07 22:56,v2/te_rel_s100,52,0.5246,0.0022,0.0174,dev only (holdout sealed) | vs te+lr -0.0011 t -1.5
+2026-12-07 22:56,v2/te_rel+lr_s100,69,0.5256,0.004,0.0184,dev only (holdout sealed) | vs te+lr +0.0000 t 0.1
+2026-12-07 22:56,v2/lr_te_s0,64,0.5246,0.0029,0.0174,dev only (holdout sealed) | vs te+lr -0.0019 t -2.6
+2026-12-07 22:56,v2/te+lr_te_s0,68,0.526,0.0039,0.0188,dev only (holdout sealed) | vs te+lr +0.0000 t 0.0
+2026-12-07 22:58,v2/te_d5_s0,51,0.5238,0.0042,0.0166,dev only (holdout sealed) | vs te+lr -0.0023 t -2.7
+2026-12-07 22:58,v2/te_d5+lr_s0,68,0.5249,0.0045,0.0177,dev only (holdout sealed) | vs te+lr -0.0009 t -2.2
+2026-12-07 22:58,v2/lr_te_s100,64,0.5243,0.0028,0.0171,dev only (holdout sealed) | vs te+lr -0.0019 t -2.6
+2026-12-07 22:58,v2/te+lr_te_s100,68,0.5258,0.0027,0.0186,dev only (holdout sealed) | vs te+lr +0.0003 t 0.5
+2026-12-07 22:59,v2/te_d5_s100,51,0.524,0.002,0.0168,dev only (holdout sealed) | vs te+lr -0.0022 t -2.6
+2026-12-07 22:59,v2/te_d5+lr_s100,68,0.5252,0.0039,0.018,dev only (holdout sealed) | vs te+lr -0.0004 t -1.0
+2026-12-07 23:00,v2/te_k200_s0,51,0.5257,0.0036,0.0185,dev only (holdout sealed) | vs te+lr -0.0002 t -0.3
+2026-12-07 23:00,v2/te_k200+lr_s0,68,0.5256,0.0043,0.0184,dev only (holdout sealed) | vs te+lr -0.0000 t -0.0
+2026-12-07 23:01,v2/te_k200_s100,51,0.5251,0.002,0.0179,dev only (holdout sealed) | vs te+lr -0.0005 t -0.7
+2026-12-07 23:01,v2/te_k200+lr_s100,68,0.5256,0.004,0.0184,dev only (holdout sealed) | vs te+lr +0.0002 t 1.0
+2026-12-07 23:07,"v2/stack:te,lr_s0",68,0.5259,0.0047,0.0187,dev only (holdout sealed) | vs te+lr -0.0001 t -0.2
+2026-12-07 23:12,"v2/stack:te,lr_s100",68,0.5248,0.0027,0.0176,dev only (holdout sealed) | vs te+lr -0.0009 t -1.5
+2026-12-07 23:16,v2/gru_s0,42,0.5249,0.004,0.0177,dev only (holdout sealed) | vs te+lr -0.0006 t -0.6
+2026-12-07 23:16,v2/te+lr+gru_s0,69,0.526,0.0037,0.0188,dev only (holdout sealed) | vs te+lr +0.0004 t 0.9
+2026-12-07 23:17,v2/te+gru_s0,53,0.5259,0.0037,0.0187,dev only (holdout sealed) | vs te+lr +0.0004 t 0.5
+2026-12-07 23:20,v2/gru_s100,42,0.5247,0.0026,0.0175,dev only (holdout sealed) | vs te+lr -0.0005 t -0.5
+2026-12-07 23:20,v2/te+lr+gru_s100,69,0.5262,0.0031,0.019,dev only (holdout sealed) | vs te+lr +0.0013 t 2.7
+2026-12-07 23:20,v2/te+gru_s100,53,0.5255,0.0025,0.0183,dev only (holdout sealed) | vs te+lr +0.0005 t 0.6
+2026-12-07 23:20,v2/te+lr+et_te+gru_s0,69,0.5263,0.0038,0.0191,dev only (holdout sealed) | vs te+lr +0.0012 t 2.0
+2026-12-07 23:20,v2/te+lr+et_te+gru_s100,69,0.5262,0.0029,0.019,dev only (holdout sealed) | vs te+lr +0.0015 t 2.6
+2026-12-07 23:21,v2/te_s-1,51,0.5255,0.005,0.0183,dev only (holdout sealed)
+2026-12-07 23:22,v2/lr_s-1,57,0.5214,0.0043,0.0142,dev only (holdout sealed)
+2026-12-07 23:22,v2/te+lr_s-1,68,0.5251,0.0051,0.0179,dev only (holdout sealed)
+2026-12-07 23:25,v2/et_te_s-1,51,0.5252,0.0046,0.018,dev only (holdout sealed) | vs te+lr -0.0001 t -0.1
+2026-12-07 23:28,v2/gru_s-1,42,0.5265,0.0068,0.0193,dev only (holdout sealed) | vs te+lr +0.0008 t 0.8
+2026-12-07 23:28,v2/te+lr+et_te+gru_s-1,69,0.5266,0.0056,0.0194,dev only (holdout sealed) | vs te+lr +0.0016 t 2.7
+2026-12-07 23:29,v2/te_s0,51,0.5051,0.0013,-0.0021,dev only (holdout sealed) | SHUFFLED TARGET
+2026-12-07 23:30,v2/lr_s0,57,0.5065,0.0012,-0.0007,dev only (holdout sealed) | SHUFFLED TARGET
+2026-12-07 23:33,v2/et_te_s0,51,0.508,0.0003,0.0008,dev only (holdout sealed) | SHUFFLED TARGET
+2026-12-07 23:36,v2/gru_s0,42,0.5035,0.002,-0.0037,dev only (holdout sealed) | SHUFFLED TARGET
+2026-12-07 23:36,v2/te+lr+et_te+gru_s0,69,0.5069,0.0009,-0.0003,dev only (holdout sealed) | SHUFFLED TARGET
+2026-12-07 23:38,v2/te_clu_s0,53,0.5252,0.0039,0.018,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0020 t -3.0
+2026-12-07 23:38,v2/te_clu+lr+et_te+gru_s0,71,0.5261,0.0039,0.0189,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0003 t -1.8
+2026-12-07 23:44,v2/gru2_s0,42,0.5248,0.0034,0.0176,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0017 t -2.4
+2026-12-07 23:44,v2/te+lr+et_te+gru2_s0,69,0.5262,0.0037,0.019,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0001 t -0.7
+2026-12-07 23:44,v2/te_clu_s100,53,0.5249,0.0024,0.0177,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0022 t -3.3
+2026-12-07 23:44,v2/te_clu+lr+et_te+gru_s100,71,0.5261,0.003,0.0189,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0001 t -0.4
+2026-12-07 23:50,v2/gru2_s100,42,0.5252,0.0029,0.018,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0013 t -1.8
+2026-12-07 23:50,v2/te+lr+et_te+gru2_s100,69,0.5263,0.0029,0.0191,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0000 t -0.3
+2026-12-08 00:46,v2/xgb_te_s0,51,0.5251,0.0041,0.0179,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0019 t -2.7
+2026-12-08 00:46,v2/te+lr+et_te+gru+xgb_te_s0,69,0.5264,0.004,0.0192,dev only (holdout sealed) | vs te+lr+et_te+gru +0.0001 t 0.5
+2026-12-08 00:47,v2/cat_te_s0,51,0.5233,0.0042,0.0161,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0041 t -4.3
+2026-12-08 00:47,v2/te+lr+et_te+gru+cat_te_s0,69,0.5261,0.0036,0.0189,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0005 t -1.4
+2026-12-08 00:50,v2/cat_alloc_s0,46,0.522,0.004,0.0148,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0055 t -5.5
+2026-12-08 00:50,v2/te+lr+et_te+gru+cat_alloc_s0,70,0.5263,0.0036,0.0191,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0001 t -0.2
+2026-12-08 00:52,v2/xgb_te_s100,51,0.5251,0.0023,0.0179,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0023 t -3.3
+2026-12-08 00:52,v2/te+lr+et_te+gru+xgb_te_s100,69,0.526,0.0025,0.0188,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0004 t -1.7
+2026-12-08 00:53,v2/cat_te_s100,51,0.523,0.0016,0.0158,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0045 t -4.6
+2026-12-08 00:53,v2/te+lr+et_te+gru+cat_te_s100,69,0.5257,0.0027,0.0185,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0009 t -2.6
+2026-12-08 00:56,v2/cat_alloc_s100,46,0.5229,0.0033,0.0157,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0039 t -4.0
+2026-12-08 00:56,v2/te+lr+et_te+gru+cat_alloc_s100,70,0.5258,0.0029,0.0186,dev only (holdout sealed) | vs te+lr+et_te+gru -0.0007 t -2.0

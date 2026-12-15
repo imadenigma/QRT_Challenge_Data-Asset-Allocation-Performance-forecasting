@@ -41,3 +41,37 @@ def ts_features(df, eps = 1e-8):
     for k,v in new.items():
         df[k] = v.astype("float32")
     return list(new)
+
+F1_CORE = ["Z_RET_1", "SHARPE_5", "SHARPE_20"]  # kept after pruning (t 0.5 vs full f1)
+
+
+def base_features(df):
+    df["LOG_TURNOVER"] = np.log(df["MEDIAN_DAILY_TURNOVER"].clip(lower=1e-6)).astype("float32")
+    return ["LOG_TURNOVER"]
+
+CS_INPUTS = ["RET_1", "Z_RET_1", "SHARPE_5", "SHARPE_20"]
+
+def cs_features(df, cols=CS_INPUTS):
+    by_date = df.groupby("TS")
+    by_group = df.groupby(["TS", "GROUP"])
+    new = []
+    for c in cols:
+        df[f"{c}_DM"] = (df[c] - by_date[c].transform("mean")).astype("float32")
+        df[f"{c}_RANK"] = by_date[c].rank(pct=True).astype("float32")
+        df[f"{c}_GDM"] = (df[c] - by_group[c].transform("mean")).astype("float32")
+        df[f"{c}_GRANK"] = by_group[c].rank(pct=True).astype("float32")
+        new += [f"{c}_DM", f"{c}_RANK", f"{c}_GDM", f"{c}_GRANK"]
+    return new
+
+
+def market_features(df):
+    by = [df["TS"], df["GROUP"]]
+    vol20 = df[RET_COLS].std(axis=1, ddof=0)
+    new = {
+        "G_DISPERSION": df["RET_1"].groupby(by).transform("std"),     # do peers move apart?
+        "G_BREADTH": (df["RET_1"] > 0).groupby(by).transform("mean"),  # share of peers up
+        "G_VOL20": vol20.groupby(by).transform("mean"),               # volatility regime
+    }
+    for k, v in new.items():
+        df[k] = v.astype("float32")
+    return list(new)
